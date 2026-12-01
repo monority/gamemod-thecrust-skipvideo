@@ -47,4 +47,4 @@ The reasoning behind the fix, including what was tried and rejected, is in `docs
 
 ## License
 
-MIT. See LICENSE. The Crust is made by VEOM Studio.
+MIT. See LICENSE. The `.pak` files only override a few gameplay assets; no original game content is redistributed. The Crust is made by VEOM Studio.
