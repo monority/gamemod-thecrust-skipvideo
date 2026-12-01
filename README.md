@@ -47,4 +47,4 @@ The reasoning behind the fix, including what was tried and rejected, is in `docs
 
 ## License
 
-Code is MIT. See LICENSE. The Crust is made by VEOM Studio.
+MIT. See LICENSE. The Crust is made by VEOM Studio.
